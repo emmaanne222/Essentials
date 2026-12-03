@@ -1,6 +1,6 @@
 //Maya ASCII 2027 scene
 //Name: New_Scene.ma
-//Last modified: Wed, Dec 02, 2026 07:26:29 PM
+//Last modified: Wed, Dec 02, 2026 07:27:22 PM
 //Codeset: 1252
 requires maya "2027";
 requires "stereoCamera" "10.0";
@@ -13,12 +13,12 @@ fileInfo "product" "Maya 2027";
 fileInfo "version" "2027";
 fileInfo "cutIdentifier" "202607171511-52c21617ee";
 fileInfo "osv" "Windows 11 Home v2009 (Build: 26200)";
-fileInfo "UUID" "6BE5C56F-45A2-9303-EABA-D391988571FD";
+fileInfo "UUID" "AD0F0DA2-456B-36FA-0E2F-3C98D6E23A0F";
 fileInfo "license" "education";
 createNode transform -s -n "persp";
 	rename -uid "342EBD3F-400A-2CB8-FDA5-2F91D5E9B07B";
 	setAttr ".v" no;
-	setAttr ".t" -type "double3" -38.246521644081298 24.925479983394965 47.507655239594868 ;
+	setAttr ".t" -type "double3" -44.409377432327886 39.176389422287642 93.012748439732576 ;
 	setAttr ".r" -type "double3" -377.73835270145861 4280.9999999996271 0 ;
 	setAttr ".rp" -type "double3" 0 0 4.4408920985006262e-15 ;
 	setAttr ".rpt" -type "double3" -2.3871993099870942e-16 -2.3467268319737004e-16 -1.0152627482523168e-14 ;
@@ -26,7 +26,7 @@ createNode camera -s -n "perspShape" -p "persp";
 	rename -uid "AF0CFA26-4830-6163-EF61-B5A1D546C018";
 	setAttr -k off ".v" no;
 	setAttr ".fl" 34.999999999999993;
-	setAttr ".coi" 62.134321937433256;
+	setAttr ".coi" 103.85298943745215;
 	setAttr ".imn" -type "string" "persp";
 	setAttr ".den" -type "string" "persp_depth";
 	setAttr ".man" -type "string" "persp_mask";
@@ -18364,7 +18364,7 @@ createNode mesh -n "pCubeShape42" -p "|notchjforsign1|pCube42";
 	setAttr ".hfd" -type "dataPolyComponent" Index_Data Face 0 ;
 createNode transform -n "pCube43";
 	rename -uid "37316F9C-4F6B-76DE-B111-26B466B9EE84";
-	setAttr ".t" -type "double3" -17.279770014051564 4.599338904197964 -0.59210538123235246 ;
+	setAttr ".t" -type "double3" -30.862743137038876 4.599338904197964 -0.59210538123235246 ;
 	setAttr ".s" -type "double3" 9.5593668395150999 24.811595097295882 14.822189201361764 ;
 createNode mesh -n "pCubeShape43" -p "pCube43";
 	rename -uid "C1130AE4-4E6B-6CE7-35E3-B7B7B937BFCA";
